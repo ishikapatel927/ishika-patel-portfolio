@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-rps" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF2F8"/>
+      <stop offset="50%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FAF5FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-rps)"/>
+  <rect x="130" y="120" width="160" height="210" rx="26" fill="#FFFFFF" stroke="#FBCFE8" stroke-width="2"/>
+  <rect x="320" y="95" width="160" height="210" rx="26" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="2"/>
+  <rect x="510" y="120" width="160" height="210" rx="26" fill="#FFFFFF" stroke="#FDE68A" stroke-width="2"/>
+  <circle cx="210" cy="205" r="36" fill="#FCE7F3"/>
+  <text x="210" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="36">🪨</text>
+  <text x="210" y="290" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#BE185D">ROCK</text>
+
+  <circle cx="400" cy="180" r="36" fill="#F3E8FF"/>
+  <text x="400" y="193" text-anchor="middle" font-family="system-ui, sans-serif" font-size="36">📄</text>
+  <text x="400" y="265" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#7E22CE">PAPER</text>
+
+  <circle cx="590" cy="205" r="36" fill="#FEF3C7"/>
+  <text x="590" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="36">✂️</text>
+  <text x="590" y="290" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#B45309">SCISSORS</text>
+</svg>

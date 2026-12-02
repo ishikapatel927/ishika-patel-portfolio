@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-ttt" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF5FF"/>
+      <stop offset="100%" stop-color="#FDF2F8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-ttt)"/>
+  <rect x="255" y="75" width="290" height="290" rx="28" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="2"/>
+  <line x1="352" y1="95" x2="352" y2="345" stroke="#FBCFE8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="448" y1="95" x2="448" y2="345" stroke="#FBCFE8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="275" y1="172" x2="525" y2="172" stroke="#FBCFE8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="275" y1="268" x2="525" y2="268" stroke="#FBCFE8" stroke-width="4" stroke-linecap="round"/>
+  <!-- X Top Left -->
+  <path d="M292 110 L328 146 M328 110 L292 146" stroke="#BE185D" stroke-width="9" stroke-linecap="round"/>
+  <!-- X Center -->
+  <path d="M382 202 L418 238 M418 202 L382 238" stroke="#BE185D" stroke-width="9" stroke-linecap="round"/>
+  <!-- X Bottom Right -->
+  <path d="M474 294 L510 330 M510 294 L474 330" stroke="#BE185D" stroke-width="9" stroke-linecap="round"/>
+  <!-- Winning line -->
+  <line x1="286" y1="104" x2="516" y2="336" stroke="#F472B6" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <!-- O marks -->
+  <circle cx="492" cy="128" r="20" stroke="#9333EA" stroke-width="8"/>
+  <circle cx="310" cy="312" r="20" stroke="#9333EA" stroke-width="8"/>
+</svg>
